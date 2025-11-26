@@ -1,0 +1,6 @@
+{
+  "name": "fnaf",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
